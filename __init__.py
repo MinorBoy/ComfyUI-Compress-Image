@@ -1,4 +1,4 @@
-from compress_image import CompressImage
+from .compress_image import CompressImage
 
 NODE_CLASS_MAPPINGS = {
     "compressImage": CompressImage
